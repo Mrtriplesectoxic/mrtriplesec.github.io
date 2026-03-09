@@ -11,3 +11,57 @@
 
 </body>
 </html>
+Deploy from branch
+main branch
+https://mrtriplesec.github.io
+www.mrtriplesectoxic.com
+mrtriplesectoxic
+│
+├── index.html
+├── upload.html
+├── style.css
+└── script.js
+<!DOCTYPE html>
+<html>
+<head>
+<title>MrTriplesecToxic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Welcome to MrTriplesecToxic</h1>
+
+<p>Post your photos and videos for free.</p>
+
+<a href="upload.html">Upload Content</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload Media</title>
+</head>
+
+<body>
+
+<h2>Upload Photo or Video</h2>
+
+<input type="file" id="fileUpload">
+
+<button onclick="upload()">Upload</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+function upload() {
+
+let file = document.getElementById("fileUpload").files[0];
+
+if(file){
+alert("File ready to upload: " + file.name);
+}
+
+}
